@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from "next";
+﻿import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import AppAnalytics from "@/components/AppAnalytics";
 import "./globals.css";
@@ -14,24 +14,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "豆阁",
-  description: "以 AI 为笔，将碧江村的建筑、雕刻与耕读文化织入像素网格。",
+  title: "豆韵 | 传统纹样拼豆设计工具",
+  description: "以AI为笔，将千年纹样织入像素网格，化作可供触摸的豆粒诗篇。",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "豆阁",
+    title: "豆韵",
   },
   icons: {
     icon: [
-      { url: "/logo.png", type: "image/png" },
+      { url: "/logo.jpg", type: "image/jpeg" },
     ],
-    apple: [{ url: "/logo.png", type: "image/png" }],
+    apple: [{ url: "/logo.jpg", type: "image/jpeg" }],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#33596a",
+  themeColor: "#111827",
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
@@ -46,7 +46,7 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} overflow-x-hidden bg-[#f3efe7] text-[#33596a] antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} overflow-x-hidden bg-gray-50 text-gray-900 antialiased`}
       >
         {children}
         <AppAnalytics />
